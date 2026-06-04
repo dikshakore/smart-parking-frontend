@@ -1,0 +1,72 @@
+/* FULL SCREEN LOADER */
+
+.full-loader-container{
+  width:100%;
+  height:calc(100vh - 80px);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#eef3f8;
+}
+
+/* LOADER CARD */
+
+.loader-box{
+  width:170px;
+  height:120px;
+  background:white;
+  border-radius:8px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* SPINNER */
+
+.loader{
+  width:55px;
+  height:55px;
+  border:6px solid #e5e7eb;
+  border-top:6px solid #ef4444;
+  border-right:6px solid #2563eb;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+  margin-bottom:15px;
+}
+
+@keyframes spin{
+  100%{
+    transform:rotate(360deg);
+  }
+}
+
+/* TEXT */
+
+.loader-text{
+  font-size:15px;
+  color:#444;
+  font-weight:500;
+}
+
+/* ERROR MESSAGE */
+
+.error-box{
+  width:220px;
+  height:90px;
+  background:white;
+  border-radius:8px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.error-text{
+  color:#ef4444;
+  font-size:15px;
+  font-weight:600;
+  line-height:24px;
+}

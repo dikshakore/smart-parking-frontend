@@ -1,0 +1,53 @@
+.payment-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.payment-subtitle{
+  color:#6B7280;
+  margin-top:5px;
+  font-size:14px;
+}
+
+.revenue-box{
+  background:#fff7ed;
+  padding:18px 24px;
+  border-radius:14px;
+  border:1px solid #fed7aa;
+  text-align:center;
+  min-width:220px;
+}
+
+.revenue-box h4{
+  color:#9A3412;
+  margin-bottom:10px;
+  font-size:15px;
+}
+
+.revenue-box h2{
+  color:#f26522;
+  font-size:30px;
+  font-weight:700;
+}
+
+.payment-search{
+  margin-bottom:20px;
+}
+
+.payment-table-wrapper{
+  width:100%;
+  overflow-x:auto;
+}
+
+.payment-paid{
+  background:#DCFCE7;
+  color:#15803D;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:700;
+}
